@@ -1,0 +1,5 @@
+<img
+    src="product.webp"
+    alt="Product name"
+    loading="lazy"
+>
